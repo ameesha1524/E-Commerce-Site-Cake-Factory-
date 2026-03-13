@@ -1,0 +1,452 @@
+body {
+       margin: 0;
+       font-family: Arial, sans-serif;
+       background-color: #F4EBE1;
+   }
+   
+   header {
+       display: flex;
+       flex-direction: row;
+       flex-basis: 600px;
+       justify-content: space-between;
+       align-items: right;
+       padding: 15px 40px;
+       background-color: #F4EBE1;
+       border-bottom: #912B2B 2px solid;
+      
+   }
+
+   #searchBar {
+   position: relative;
+    top: 20px;
+    left: 33%;
+    padding: 10px;
+    border: 2px solid #912B2B;
+    width: 500px;
+    border-radius: 5px;
+}
+
+   
+.kumbh-sans-bold {
+       font-family: "Kumbh Sans", sans-serif;
+       font-optical-sizing: auto;
+       font-weight: 800;
+       font-style: normal;
+       font-variation-settings:
+       "YOPQ" 300;
+     }
+   
+   
+   .logo 
+   {
+       margin-top: 13px;
+     
+       font-size: 24px;
+       font-weight: bold;
+       color: #912B2B;
+       letter-spacing: -3px;
+       word-spacing: 1px;
+       font-family:'Kumbh Sans';
+       
+   }
+   
+   
+   nav ul {
+       list-style: none;
+       display: flex;
+       align-self:flex-end ;
+       gap: 20px;
+   }
+   
+   nav ul li a {
+       text-decoration: none;
+       color:#912B2B;
+       margin-top: 15px;
+      
+       
+   }
+
+   nav ul li a.active {
+       
+    text-decoration: underline;
+}
+
+   .cart {
+       position: relative;
+       display: inline-block;
+   }
+   
+   .cart-badge {
+       background: rgb(230, 108, 108);
+       color: white;
+       font-size: 12px;
+       font-weight: bold;
+       border-radius: 50%;
+       padding: 5px 8px;
+       position: absolute;
+       top: -5px;
+       right: -10px;
+       display: none; 
+   }
+   
+
+   .homemade-apple-regular {
+       font-family: "Homemade Apple", cursive;
+       font-weight: 400;
+       font-style: normal;
+     }
+
+     
+   h1
+   {
+       font-family:"Homemade Apple";
+       text-align: center;
+       color: #B62424;
+       font-size: 50px;
+   }
+   
+  
+   
+   .cart img {
+       width: 30px;
+       cursor: pointer;
+       margin-top: 9px;
+   }
+
+
+   .product-grid {
+       padding: 10px;
+       margin: 50px 0px 0px 80px ;
+       
+       display: grid;
+       grid-template-columns: repeat(3, 1fr);
+       row-gap: 30px;
+       column-gap: 10px;
+   }
+   
+   .product-card1 {
+       background-color: #912B2B;
+       border-radius: 15px;
+       width:226px;
+       height:305px;
+       text-align: center;
+       position: relative;
+       display: flex;
+       flex-direction: row;
+   }
+
+    .product-card1 .foodname ,
+    .product-card2 .foodname
+    {
+        font-family:"Licorice";
+        position: absolute;
+        bottom:50px;
+        left:46px;
+        font-size: 30px;
+        background-color:#912B2B;
+        border: none;
+        margin-top: 10px;
+        cursor: pointer;
+        color: white;
+    }
+
+
+
+   .product-card2 {
+       background-color: #B62424;
+      
+       border-radius: 15px;
+       width:226px;
+       height:305px;
+       text-align: center;
+       position: relative;
+       display: flex;
+   }
+
+   .product-card2 .foodname 
+   {
+       font-family:"Licorice";
+       position: absolute;
+       bottom:50px;
+       left:46px;
+       font-size: 30px;
+       background-color:#B62424;
+       border: none;
+       margin-top: 10px;
+       cursor: pointer;
+       color: white;
+       text-decoration: none;
+   }
+
+   .product-card1 .foodname::after,
+.product-card2 .foodname::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 5px;
+    width: 0;
+    height: 2px;
+    background-color: white;
+    transition: width 0.4s ease-in-out;
+}
+
+.product-card1 .foodname:hover::after,
+.product-card2 .foodname:hover::after {
+    width: 100%; /* Expands from left to right */
+}
+
+   .product-card1 {
+       transition: transform 0.3s ease-in-out;
+     }
+     
+     .product-card1:hover{
+       transform: scale(1.05);
+     }
+
+     .product-card2 {
+       transition: transform 0.3s ease-in-out;
+     }
+     
+     .product-card2:hover{
+       transform: scale(1.05);
+     }
+
+   .product-grid img
+   {
+       width: 185px;
+       height:193px;
+       margin:20px;
+       border-radius:15px;
+   }
+
+   .view-btn {
+       position: absolute;
+       bottom: 15px;
+       right: 15px;
+       background: white;
+       border: none;
+       border-radius: 15px;
+       width: 37.79px;
+       height: 29px;
+       font-size: 20px;
+       cursor: pointer;
+       font-family:"Homemade Apple";
+       
+   }
+
+   .henny-penny-regular {
+       font-family: "Henny Penny", system-ui;
+       font-weight: 400;
+       font-style: normal;
+     }
+
+   .view-btn:hover
+   {
+       background-color: rgb(255, 215, 215);
+       color: #740404;
+   }
+
+
+   .more {
+       text-align: center;
+       margin: 30px 0;
+   }
+   
+   .more-btn {
+       background: none;
+       border: 3px solid #B62424;
+       padding: 10px 10px;
+       width: 717px;
+       height: 95px;
+       font-size: 30px;
+       color: #B62424;
+       border-radius: 50px;
+       font-family: "Henny Penny";
+       cursor: pointer;
+   }   
+
+   .more-btn:hover
+   {
+       background-color: #B62424;
+       color: #EAD8C5;
+   }
+
+   .kbox
+   {
+        position: absolute;
+        left:400px;
+   }
+   .knowabtus
+   {
+       margin: 150px 40px 50px 40px ;
+       width: 1000px;
+       height: 930px;
+       
+       background:linear-gradient(#650606,#912B2B);
+   }
+
+   .info1
+   {
+       position: relative;
+       width:623px;
+       height:300px;
+       background-color: #EAD8C5;
+       border-top-right-radius:360px ;
+       border-bottom-right-radius: 360px;
+       top:100px;
+   }
+
+   .info2
+   {
+       position: relative;
+       width:623px;
+       height:300px;
+       background-color: #EAD8C5;
+       border-top-left-radius:360px ;
+       border-bottom-left-radius: 360px;
+       top:200px;
+       left:378px;
+   }
+
+   .info1 img
+   {
+       position: relative;
+       left:350px;
+       top:25px;
+       border-radius: 50%;
+       height:250px;
+   }
+
+   .castoro-regular {
+       font-family: "Castoro", serif;
+       font-weight: 400;
+       font-style: normal;
+     }
+     
+     .castoro-regular-italic {
+       font-family: "Castoro", serif;
+       font-weight: 400;
+       font-style: italic;
+     }
+     
+
+   .info2 img
+   {
+       position: relative;
+       left:25px;
+       top:25px;
+       border-radius: 50%;
+       height:250px;
+   }
+
+   .knowabtus .info1 h2{
+       position: absolute;
+       top:8px;
+       left: 20px;
+       font-family: "Henny Penny";
+       font-size: 25px;
+       font-weight: lighter;
+   }   
+
+   .knowabtus .info1 p{
+       position: absolute;
+       top:60px;
+       left: 20px;
+       width:340px;
+       font-family: "Castoro";
+       font-size:18px;
+       font-weight: 2;
+   }   
+
+   .knowabtus .info2 h2{
+       position: absolute;
+       top:8px;
+       left: 280px;
+       font-family: "Henny Penny";
+       font-size: 25px;
+       font-weight: lighter;
+   }   
+
+   .knowabtus .info2 p{
+       position: absolute;
+       top:80px;
+       left: 280px;
+       width:340px;
+       text-align: end;
+       font-family: "Castoro";
+       font-size:18px;
+       font-weight: 2;
+   }   
+
+   .licorice-regular {
+       font-family: "Licorice", cursive;
+       font-weight: 400;
+       font-style: normal;
+     }
+     
+   footer {
+       background-color: #912B2B;
+       color: #F4EBE1;
+       padding: 20px;
+       text-align: center;
+       display: flex;
+       width: 100%;
+       height:350px;
+       justify-content:space-between;
+   }
+   
+   .contact p {
+       font-size: 68.2px;
+       margin:50px 50px 50px 100px;
+       font-family: "Licorice";
+       width: 250px;
+       height:233px;
+       text-align: left;
+   }
+   
+   .footer-info {
+       font-size: 14px;
+       width: 50%;
+       font-family: "Castoro";
+       
+   }
+   
+   .social-icons {
+       margin: 10px 0;
+      
+   }
+   
+   .dot {
+       width: 39px;
+       height:39px;
+       background-color: white;
+       border-radius: 50%;
+       display: inline-block;
+       margin: 0 5px;
+   }
+   
+   input[type="email"] {
+       margin-top: 20px;
+       padding: 8px;
+       width: 250px;
+       height:30px;
+       border: 3px solid white;
+       background-color: #912B2B;
+   }
+
+
+   .left {
+    width: 50%;
+    background: #6a040f;
+    color: white;
+    padding: 50px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 30px;
+}
+
+.right {
+    width: 50%;
+    padding: 50px;
+    font-size: 16px;
+}
+

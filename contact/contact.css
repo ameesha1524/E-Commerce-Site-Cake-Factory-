@@ -1,0 +1,200 @@
+
+body {
+       margin: 0;
+       font-family: Arial, sans-serif;
+       background-color: #F4EBE1;
+   }
+   
+   
+   header {
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       padding: 15px 40px;
+       background-color: #F4EBE1;
+       border-bottom: #912B2B 2px solid;
+   }
+
+   .kumbh-sans-bold {
+       font-family: "Kumbh Sans", sans-serif;
+       font-optical-sizing: auto;
+       font-weight: 800;
+       font-style: normal;
+       font-variation-settings:
+         "YOPQ" 300;
+     }
+   
+   .logo {
+       margin-top: 6px;
+       font-size: 24px;
+       font-weight: bold;
+       color: #912B2B;
+       letter-spacing: -3px;
+       word-spacing: 1px;
+       font-family: 'Kumbh Sans', sans-serif;
+   }
+   
+   
+   nav ul {
+       list-style: none;
+       display: flex;
+       gap: 20px;
+   }
+   
+   nav ul li a {
+       text-decoration: none;
+       color: #912B2B;
+       font-size: 16px;
+   }
+   
+   nav ul li a.active {
+       
+       text-decoration: underline;
+   }
+   
+   .cart img {
+       width: 30px;
+       cursor: pointer;
+       margin-top: 9px;
+       margin-right: 2px;
+   }
+   
+   
+   .contact-container {
+       display: flex;
+       height: 100vh;
+   }
+   
+   
+   .left-panel {
+       width: 40%;
+       height: 100%;
+       background-color: #912B2B;
+       color: white;
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+       align-items: center;
+       text-align: left;
+       font-size: 50px;
+       font-family: 'Licorice', cursive;
+       padding: 40px;
+       line-height: 1.5;
+   }
+   
+
+   .right-panel {
+       width: 60%;
+       padding: 50px;
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+   }
+   
+
+   .contact-info {
+       margin-top: 30px;
+       margin-bottom: 20px;
+   }
+   
+   .contact-info p {
+       font-size: 14px;
+       color: #333;
+       font-family: "Castoro";
+   }
+   
+   .contact-info a {
+       font-style: italic;
+       color: #912B2B;
+       text-decoration: none;
+   }
+   
+   .contact-info hr {
+       border: none;
+       border-top: 1px solid #912B2B;
+       margin: 10px 0;
+   }
+   
+   
+   .form-title {
+       font-size: 24px;
+       font-family: 'Licorice', cursive;
+       color: #912B2B;
+   }
+   
+   form {
+       display: flex;
+       flex-direction: column;
+       gap: 10px;
+   }
+   
+   form label {
+       font-weight: bold;
+       font-size: 14px;
+   }
+   
+   form input {
+       padding: 8px;
+       font-size: 14px;
+       border: 1px solid #ccc;
+       border-radius: 5px;
+   }
+   
+   form button {
+       background-color: #912B2B;
+       color: white;
+       font-size: 16px;
+       padding: 10px;
+       border: none;
+       cursor: pointer;
+       margin-top: 10px;
+       border-radius: 5px;
+   }
+   
+   form button:hover {
+       background-color: #741E1E;
+   }
+   
+   
+.error {
+    border: 2px solid rgb(226, 101, 101);
+}
+
+
+.char-count {
+    font-size: 12px;
+    color: rgb(104, 14, 14);
+    margin-left: 5px;
+}
+
+
+.tooltip {
+    background-color: black;
+    color: white;
+    font-size: 12px;
+    padding: 5px;
+    position: absolute;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+   
+   /* Responsive Design */
+   @media screen and (max-width: 768px) {
+       .contact-container {
+           flex-direction: column;
+       }
+   
+       .left-panel {
+           width: 100%;
+           padding: 20px;
+           font-size: 24px;
+           text-align: center;
+       }
+   
+       .right-panel {
+           width: 100%;
+           padding: 20px;
+       }
+   }
+   

@@ -1,0 +1,177 @@
+
+body {
+       margin: 0;
+       font-family: Arial, sans-serif;
+       background-color: #F4EBE1;
+   }
+   
+   header {
+       display: flex;
+       flex-direction: row;
+       flex-basis: 600px;
+       justify-content: space-between;
+       align-items: right;
+       padding: 15px 40px;
+       background-color: #F4EBE1;
+       border-bottom: #912B2B 2px solid;
+      
+   }
+
+   
+.kumbh-sans-bold {
+       font-family: "Kumbh Sans", sans-serif;
+       font-optical-sizing: auto;
+       font-weight: 800;
+       font-style: normal;
+       font-variation-settings:
+         "YOPQ" 300;
+     }
+   
+   
+   .logo 
+   {
+       margin-top: 13px;
+     
+       font-size: 24px;
+       font-weight: bold;
+       color: #912B2B;
+       letter-spacing: -3px;
+       word-spacing: 1px;
+       font-family:'Kumbh Sans';
+       
+   }
+   
+   
+   nav ul {
+       list-style: none;
+       display: flex;
+       gap: 20px;
+   }
+   
+   nav ul li a {
+       text-decoration: none;
+       color:#912B2B;
+       margin-top: 15px;
+      
+       
+   }
+   nav ul li a.active {
+       
+    text-decoration: underline;
+}
+  
+   
+   .cart img {
+       width: 30px;
+       cursor: pointer;
+       margin-top: 9px;
+       margin-right: 2px;
+   }
+
+  
+   
+   .main-content {
+       display: flex;
+       align-items: left;
+       
+       background-color: #912B2B;
+       color: rgb(93, 63, 63);
+   }
+
+   .image-container
+   {
+       background-color: #912B2B;
+       width:40%;
+       height: 560px;
+       padding: 60px 50px 0px 110px;
+   }
+   
+   .image-container img {
+       
+       width: 300px;
+       height: 400px;
+       border: 3px solid #F4EBE1;
+       border-radius: 15px;
+   }
+   
+   .castoro-titling-regular {
+       font-family: "Castoro Titling", serif;
+       font-weight: 200;
+       font-style: normal;
+     }
+     
+   .text-container {
+      
+       background-color: #F4EBE1;
+       padding: 90px 50px 0px 50px;
+       text-align: center;
+       width:50%
+       
+   }
+
+   .text-container h1
+   {
+       font-family: 'Castoro Titling';
+       font-size: 40px;
+       color: #912B2B;
+   }
+   
+   .text-container p{
+       color: black;
+   }
+   .henny-penny-regular {
+       font-family: "Henny Penny", system-ui;
+       font-weight: 400;
+       font-style: normal;
+     }
+     
+   .shop-button {
+       padding: 10px 20px;
+       margin-top: 30px;
+       width: 174px;
+       height: 44.35;
+       border: none;
+       border-radius: 42px;
+       background-color: #a52a2a;
+       color: white;
+       cursor: pointer;
+       font-size: 16px;
+       font-family: 'Henny Penny';
+       
+   }
+
+   
+
+   .image-container img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.text-container h1, 
+.text-container p, 
+.shop-button {
+    animation: fadeIn 1s ease-in-out;
+}
+
+
+
+
+
+
+.shop-button {
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    
+}
+
+.shop-button:hover {
+    transform: scale(1.1);
+    background-color:rgb(209, 77, 74);
+}
+   
+   

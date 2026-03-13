@@ -1,0 +1,179 @@
+body {
+       margin: 0;
+       font-family: Arial, sans-serif;
+       background-color: #F4EBE1;
+   }
+   
+   header {
+       display: flex;
+       flex-direction: row;
+       flex-basis: 600px;
+       justify-content: space-between;
+       align-items: right;
+       padding: 15px 40px;
+       background-color: #F4EBE1;
+       border-bottom: #912B2B 2px solid;
+      
+   }
+
+   
+.kumbh-sans-bold {
+       font-family: "Kumbh Sans", sans-serif;
+       font-optical-sizing: auto;
+       font-weight: 800;
+       font-style: normal;
+       font-variation-settings:
+       "YOPQ" 300;
+     }
+   
+   
+   .logo 
+   {
+       margin-top: 13px;
+     
+       font-size: 24px;
+       font-weight: bold;
+       color: #912B2B;
+       letter-spacing: -3px;
+       word-spacing: 1px;
+       font-family:'Kumbh Sans';
+       
+   }
+   
+   
+   nav ul {
+       list-style: none;
+       display: flex;
+       align-self:flex-end ;
+       gap: 20px;
+   }
+   
+   nav ul li a {
+       text-decoration: none;
+       color:#912B2B;
+       margin-top: 15px;
+      
+       
+   }
+
+   .cart {
+       position: relative;
+       display: inline-block;
+   }
+   
+   .cart-badge {
+       background: rgb(230, 108, 108);
+       color: white;
+       font-size: 12px;
+       font-weight: bold;
+       border-radius: 50%;
+       padding: 5px 8px;
+       position: absolute;
+       top: -5px;
+       right: -10px;
+       display: none; 
+   }
+   
+   .cart img {
+       width: 30px;
+       cursor: pointer;
+       margin-top: 9px;
+   }
+
+
+
+   .product-list {
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       padding: 30px 10%;
+       
+   }
+   
+   .product {
+       display: flex;
+       align-items: center;
+       width: 100%;
+       max-width: 900px;
+       background:#F4EBE1;
+       padding: 20px;
+       margin-bottom: 30px;
+       border: #912B2B 2px solid;
+       border-radius: 40px;
+       
+      
+   }
+
+   .product:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease-in-out;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+   
+   .product img {
+       width: 260px;
+       height: auto;
+       border-radius: 15px;
+   }
+   
+   .product-details {
+       margin-left: 50px;
+       max-width: 500px;
+   }
+   
+   
+   .product-details h1 {
+       font-size: 39.1px;
+       font-family: "Homemade Apple", cursive;
+       color: #912B2B;
+       margin-bottom: 2px;
+   }
+   
+   .tagline {
+       font-family: "Homemade Apple",cursive;
+       color: #0d0d0d;
+       font-size: 16px;
+       margin-top: 2px;;
+   }
+   
+   .product-details h2, .product-details h3 {
+       font-family: "Henny Penny";
+       color: #0a0a0a;
+       margin-top: 10px;
+   }
+   
+   .info {
+       
+       font-family: "Castoro";
+       font-size: 14px;
+       color: #161515;
+       
+   }
+
+   .price
+   {
+      position:absolute;
+      top:450px;
+      left:200px
+   }
+   
+   /* Responsive Design */
+   @media screen and (max-width: 768px) {
+       .product {
+           flex-direction: column;
+           text-align: center;
+       }
+   
+       .product img {
+           width: 100%;
+           max-width: 300px;
+           margin-bottom: 15px;
+       }
+   
+       .product-details {
+           margin-left: 0;
+       }
+   }
+
+
+
